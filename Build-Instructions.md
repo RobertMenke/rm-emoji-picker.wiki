@@ -1,6 +1,13 @@
 # Getting Started
 
-This repo uses webpack and babel to create a UMD module that is consumable across browsers that support the ES5 spec. In order to get up and running first clone the repo. Second, in your terminal window in the project directory run `npm run build-lib`. Third, open a new terminal tab and run `npm run build-example` in order to be able to see the results of your work in the examples/index.html web page. Finally, open another terminal tab and run `npm run styles` to see changes to your scss take effect.
+This repo uses webpack and babel to create a UMD module that is consumable across browsers that support the ES5 spec. 
+
+To get up and running follow these steps:
+
+1. Clone the repo `git clone https://github.com/RobertMenke/rm-emoji-picker.git`
+2. In your terminal window in the project directory run `npm run build-lib`. This will start the webpack build for the EmojiPicker.js library.
+3. Open a new terminal tab and run `npm run build-example` in order to be able to see the results of your work in the examples/index.html web page. Open examples/index.html in your browser of choice to see your changes.
+4. Open another terminal tab and run `npm run styles` to see changes to your scss take effect.
 
 At this point, webpack will be watching for changes in your javascript and mustache files. 
 
